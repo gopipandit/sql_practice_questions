@@ -221,5 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#DuckDB for practice
 practice.db
 practice.db.wal
